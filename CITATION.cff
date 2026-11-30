@@ -15,11 +15,15 @@ authors:
     given-names: "Rodrigo"
     affiliation: "Federal University of Rio Grande do Norte (UFRN), Brazil"
     orcid: "https://orcid.org/0009-0001-0363-2017"
-version: "1.2.2"
-date-released: "2026-10-13"
+version: "1.2.3"
+date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/RodrigoOrvate/Crosstrack-validator"
 doi: "10.5281/zenodo.19323216"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24687556"
+    description: "Original video recordings analyzed with this pipeline (separate Zenodo data set)"
 keywords:
   - DeepLabCut
   - animal tracking

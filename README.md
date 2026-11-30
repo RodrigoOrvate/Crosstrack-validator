@@ -286,7 +286,9 @@ The pipeline can generate:
 
 ## Data Availability
 
-This repository contains source code, notebooks, scripts, small example TXT files, and the study dataset (`Data/Study_dataset/`): the frame-resolved TopScan and DeepLabCut coordinate files, including the held-out network predictions, analyzed in the article. Original videos are not included and are available from the corresponding author on reasonable request.
+This repository contains source code, notebooks, scripts, small example TXT files, and the study dataset (`Data/Study_dataset/`): the frame-resolved TopScan and DeepLabCut coordinate files, including the held-out network predictions, analyzed in the article. The original videos (six three-arena mosaics and the 18 arena-specific recordings derived from them) are archived in a separate Zenodo record:
+
+> https://doi.org/10.5281/zenodo.24687556
 
 The archived software release is available through Zenodo:
 
@@ -304,7 +306,10 @@ Update will occur after publication:
 > Arruda, R. et al. Manuscript in preparation. Article title, journal information, and DOI will be added after peer review and publication.
 
 **Pipeline software:**
-> Orvate, R. (2026). *CrossTrack Validator: A Python Pipeline for DeepLabCut vs. TopScan Validation* (v1.1.1). Zenodo. https://doi.org/10.5281/zenodo.19323216
+> Orvate, R. (2026). *CrossTrack Validator: A Python Pipeline for DeepLabCut vs. TopScan Validation* (v1.2.3). Zenodo. https://doi.org/10.5281/zenodo.19323216
+
+**Video dataset:**
+> Orvate, R., Ribeiro, L., Baracho, A. L., Azevedo, A. L., Cammarota, N. B., Carneiro, L., Rossato, J. I., & Cammarota, M. (2026). *Video recordings for "Behavioral validation of a DeepLabCut-based pipeline for novel object recognition analysis in rats"* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24687556
 
 You can also use the **Cite this repository** button on GitHub, powered by the `CITATION.cff` file.
 

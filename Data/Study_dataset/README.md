@@ -50,5 +50,5 @@ DIRETORIO_DLC_TXT     = os.path.join(RAIZ, 'Data', 'Study_dataset', 'DLC') + os.
 
 The object regions of interest calibrated for each recording and the manual exploration scores
 of the two observers are defined in the analysis code. Filtering, alignment, smoothing, and the
-exclusion of the first 150 frames are applied by the pipeline. Original videos are not included;
-they are available from the corresponding author on reasonable request.
+exclusion of the first 150 frames are applied by the pipeline. The original videos are archived
+in a separate Zenodo record: https://doi.org/10.5281/zenodo.24687556.
